@@ -1,0 +1,8 @@
+{
+  "package": "local.bricktable.app",
+  "label": "BrickTable",
+  "icontop": "icon.png",
+  "icon": "",
+  "launch": "launch.sh",
+  "description": "Wavetable synth with arpeggiator, pads in scale and USB MIDI"
+}

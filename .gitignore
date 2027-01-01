@@ -1,0 +1,9 @@
+.DS_Store
+._*
+__pycache__/
+build/
+dist/
+# card backups and logs with local paths
+backup/
+# presets and tools that are not distributed
+private/
